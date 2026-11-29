@@ -4,7 +4,6 @@
   <a href="ARXIV_ABS_URL">
     <img src="https://img.shields.io/badge/arXiv-B31B1B?style=flat-square" alt="arXiv">
   </a>
-  &nbsp;
   <a href="https://seonggwanko.github.io/projects/proxycam">
     <img src="https://img.shields.io/badge/Project%20Page-245A81?style=flat-square" alt="Project Page">
   </a>
