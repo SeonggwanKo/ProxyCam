@@ -26,11 +26,13 @@ The code and dataset will be released soon.
 
 ## TL;DR
 
-We propose ProxyCam, a novel video reshooting method that utilizes proxy representation to generate videos following extreme camera trajectories. A proxy representation approximately indicates unseen regions of the source video to serve as a reference.
+We propose ProxyCam, a novel video reshooting method that utilizes proxy representation to generate videos following extreme viewpoint changes. The proxy represents the scene with animated 3D primitives without detailed scene reconstruction.
 
 ## Showcase
 
-![ProxyCam video reshooting demo](assets/proxycam_demo.gif)
+<p align="center">
+  <video src="https://github.com/SeonggwanKo/ProxyCam/raw/main/assets/proxycam_teaser_720p.mp4" controls muted autoplay loop playsinline width="100%"></video>
+</p>
 
 ## BibTeX
 
