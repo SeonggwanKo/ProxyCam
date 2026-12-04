@@ -30,9 +30,7 @@ We propose ProxyCam, a novel video reshooting method that utilizes proxy represe
 
 ## Showcase
 
-<p align="center">
-  <video src="https://github.com/SeonggwanKo/ProxyCam/raw/main/assets/proxycam_teaser_720p.mp4" controls muted autoplay loop playsinline width="100%"></video>
-</p>
+![ProxyCam video reshooting demo](assets/proxycam_demo.gif)
 
 ## BibTeX
 
